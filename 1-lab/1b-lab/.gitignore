@@ -43,6 +43,7 @@ terraform.rc
 
 # Ignore keys
 *.json 
+!16-cloudwatch-agent-config.json
 !tests/event.json
 !tests/output.json
 *.pem
